@@ -79,7 +79,7 @@ being claimed.
 
 ## Reporting security-sensitive findings
 
-Use the security surface for private or security-sensitive findings. Do not attach secrets, private keys, password exports, access tokens, or unredacted diagnostics to public issues.
+Report private or security-sensitive findings to [shadowfetchstudio@gmail.com](mailto:shadowfetchstudio@gmail.com). Do not attach secrets, private keys, password exports, access tokens, or unredacted diagnostics to public issues.
 
 For hardware and install bugs, GitHub Issues are fine. If you include `shadowfetch-health --json`, remove anything you consider private before posting.
 
