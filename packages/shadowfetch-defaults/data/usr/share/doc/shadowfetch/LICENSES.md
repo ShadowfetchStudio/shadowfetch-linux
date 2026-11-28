@@ -64,5 +64,5 @@ The complete corresponding source for the Shadowfetch packages is:
     (see `SOURCES.md`)
 
 For source of any upstream Debian/KDE component, contact
-signing@shadowfetch.com and we will direct you to, or provide, the exact
+shadowfetchstudio@gmail.com and we will direct you to, or provide, the exact
 corresponding source for the version shipped.

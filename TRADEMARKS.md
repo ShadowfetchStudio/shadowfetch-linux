@@ -33,4 +33,4 @@ repository covers the project's own code and packaging. Every bundled upstream D
 retains its own upstream license; per-package copyright and licensing is recorded in each
 package's `debian/copyright`. Population of the ISO from those packages does not relicense them.
 
-Questions about trademark or brand use: **maintainers@shadowfetch.com**.
+Questions about trademark or brand use: **shadowfetchstudio@gmail.com**.

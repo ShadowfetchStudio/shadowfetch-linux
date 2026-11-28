@@ -74,5 +74,5 @@ source archive and Debian source control file. ShadowCode's source is in the
 `third-party-source` folder described above. The project's public home and
 issue tracker are at https://github.com/Shadowfetchapps/shadowfetch-linux .
 For the corresponding source of any upstream Debian/KDE component shipped in
-this image, email signing@shadowfetch.com and we will provide the exact source
+this image, email shadowfetchstudio@gmail.com and we will provide the exact source
 for the version shipped, at no more than the cost of distribution.
