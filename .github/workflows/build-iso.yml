@@ -95,7 +95,7 @@ jobs:
           PY
           git diff --check
       - name: Build unsigned candidate packages
-        run: make packages
+        run: make packages-local
       - uses: actions/upload-artifact@v4
         with:
           name: unsigned-candidate-packages

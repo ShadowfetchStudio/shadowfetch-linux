@@ -253,6 +253,24 @@ deps:
 
 packages: $(PACKAGES_STAMP)
 
+# Build only this repository's Debian packages without fetching the external
+# pinned ShadowCode .deb (used by hosted CI when the upstream v1.0.1 release
+# asset is unavailable; full ISO builds still require `make shadowcode`).
+packages-local: stamp-version
+	@mkdir -p $(BUILD_DIR)
+	@for pkg in $(PACKAGES); do \
+		echo ">>> Building $$pkg" ; \
+		if [ "$$pkg" = shadowfetch-drkonqi-pickup ]; then \
+			bash $(ROOT)/tools/build_drkonqi_pickup.sh --build || exit 1 ; \
+		else \
+			( cd $(ROOT)/packages/$$pkg && dpkg-buildpackage -us -uc -b ) || exit 1 ; \
+		fi ; \
+		mv $(ROOT)/packages/*.deb $(BUILD_DIR)/ 2>/dev/null || true ; \
+		mv $(ROOT)/packages/*.changes $(ROOT)/packages/*.buildinfo $(BUILD_DIR)/ 2>/dev/null || true ; \
+	done
+	@echo ">>> Built local packages:"
+	@ls -1 $(BUILD_DIR)/*.deb
+
 # The version lives in exactly one place: VERSION above. It used to also live
 # in shadowfetch-branding's data files, hand-edited, and 2.1.0 shipped an image
 # whose os-release, version file and Calamares branding all said 2.0.1 -
